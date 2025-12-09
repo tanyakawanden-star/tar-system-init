@@ -1,0 +1,12 @@
+// resources/sass/app.scss
+// your variables (override bootstrap variables here if needed)
+@use "sass:map";
+@use "sass:color";
+
+// Import Bootstrap (via node_modules)
+@import "bootstrap/scss/bootstrap";
+
+// small app-level overrides
+body {
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}

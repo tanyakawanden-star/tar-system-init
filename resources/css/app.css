@@ -1,0 +1,8 @@
+/* resources/css/app.css (or add to resources/sass/app.scss) */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small utility overrides to smooth shadows and fonts */
+body { -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; }
+.card { @apply bg-white shadow rounded-lg; }
